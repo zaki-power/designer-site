@@ -1,0 +1,136 @@
+ .intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.type-of-product {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro p {
+  font-size: 48px;
+  font-weight: bolder;
+  flex-wrap: 1;
+  line-height: 1.2em;
+  text-align: center;
+  margin-bottom: 60px;
+  width: 60%;
+}
+
+.type-of-product div:not(.expertise) {
+  font-family: arial;
+  font-size: 14px;
+  margin: 5px;
+  background-color: #e8e5e480; /* Gray background for type-of-product divs */
+  padding: 7px;
+  border-radius: 20px;
+}
+
+.expertise {
+  background-color: white; /* White background for expertise div */
+}
+
+.images-container {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  gap: 20px; /* Adds space between grid items */
+  justify-items: center; /* Centers items horizontally */
+  align-items: center; /* Centers items vertically */
+  width: 100%; /* Use relative width for responsiveness */
+  max-width: 100rem; /* Optional: Set a maximum width */
+}
+
+.images-container div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+  aspect-ratio: 16 / 9; /* Maintains a consistent aspect ratio */
+  width: 100%; /* Ensure the div takes full width */
+  position: relative;
+}
+
+.images-container div img,
+.images-container div video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.3s; /* Smooth transition for the blur effect */
+}
+
+.images-container div img:hover,
+.images-container div video:hover {
+  filter: blur(5px); /* Applies a blur effect on hover */
+}
+
+.images-container div i {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 2;
+  font-size: 45px; /* Adjust the size of the icon */
+  color: #0f0f10; /* Adjust the color of the icon */
+  background-color: white; /* Add background color to the icon */
+  border-radius: 50%; /* Make the icon circular */
+  width: 50px;
+  height: 50px;
+  padding: 10px; /* Add padding to the icon */
+  display: flex; /* Use flexbox to center the icon */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  opacity: 0; /* Initially hide the icon */
+  transition: opacity 0.3s; /* Smooth transition for the opacity */
+}
+
+.images-container div:hover i {
+  opacity: 1; /* Show the icon on hover */
+}
+
+.final-text div:nth-child(1){
+  font-size: 38px;
+  color: #0f0f10;
+
+  word-spacing: 0.8mm;
+  text-align: center;
+}
+.final-text div:nth-child(2){
+  color: rgb(184, 181, 181);
+  font-size: 38px;
+  margin-top: 10px;
+  text-align: center;
+
+}
+.final-text div:nth-child(2):hover{
+  color: rgb(122, 122, 122);
+}
+.final-text{
+  margin-top:100px;
+  margin-bottom: 100px;
+}
+.info-site{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%; 
+}
+.info-site div{
+    display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+
+}
+.info-site:nth-child(2){
+  color: rgb(199, 191, 191);
+}
+@media 

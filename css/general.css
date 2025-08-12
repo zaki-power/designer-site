@@ -1,0 +1,17 @@
+.hole-page{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ 
+}
+body{
+  margin-top:60px ;
+  margin-bottom:100px;
+  margin-left: 0;
+  margin-right:0 ;
+  font-family: arial
+}
+p{
+  margin: 0px;
+}
